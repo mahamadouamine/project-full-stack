@@ -1,0 +1,39 @@
+Emploi du temps type (30 min par tranche)
+Horaire	Lundi → Dimanche	Couleur
+5h10–5h40	Fajr + Coran + ablutions	Violet clair
+5h40–6h10	Course / sport léger	Orange clair
+6h10–6h40	Douche	Jaune clair
+6h40–7h10	Lecture / préparation mentale	Jaune clair
+7h10–7h40	Bac – Maths/Physique/SVT	Bleu clair
+7h40–8h10	Bac – Maths/Physique/SVT	Bleu clair
+8h10–8h40	Bac – Maths/Physique/SVT	Bleu clair
+8h40–9h10	Bac – Maths/Physique/SVT	Bleu clair
+9h10–9h40	Bac – Maths/Physique/SVT	Bleu clair
+9h40–10h10	Bac – Maths/Physique/SVT	Bleu clair
+10h10–10h40	Informatique – C	Vert clair
+10h40–11h10	Informatique – C	Vert clair
+11h10–11h40	Informatique – C	Vert clair
+11h40–12h10	Informatique – C	Vert clair
+12h10–12h40	Informatique – C	Vert clair
+12h40–13h10	Informatique – C	Vert clair
+13h10–13h40	Informatique – C	Vert clair
+13h40–14h10	Pause / repas	Jaune clair
+14h10–14h40	Pause / repas	Jaune clair
+14h40–15h10	Informatique – Python	Vert pastel
+15h10–15h40	Informatique – Python	Vert pastel
+15h40–16h10	Informatique – Python	Vert pastel
+16h10–16h40	Informatique – Python	Vert pastel
+16h40–17h10	Informatique – Python	Vert pastel
+17h10–17h40	Football	Orange clair
+17h40–18h10	Football	Orange clair
+18h10–18h40	Douche / récupération	Jaune clair
+18h40–19h10	Informatique – Web (HTML/CSS/JS/React)	Turquoise clair
+19h10–19h40	Informatique – Web	Turquoise clair
+19h40–20h10	Informatique – Web	Turquoise clair
+20h10–20h40	Informatique – Web	Turquoise clair
+20h40–21h00	Maghrib + repas	Jaune clair
+21h00–21h20	Isha + ablutions	Violet clair
+21h20–21h50	Exercices Bac / Informatique	Rose clair
+21h50–22h20	Exercices Bac / Informatique	Rose clair
+22h20–22h30	Exercices Bac / Informatique	Rose clair
+22h30–5h10	Sommeil	–

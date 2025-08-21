@@ -1,0 +1,306 @@
+Niveau 1 – Bases de la programmation + Web fondamental
+
+Durée : 3 à 4 mois
+
+Langages & compétences
+
+C (bas niveau, logique, mémoire)
+
+Variables, pointeurs, tableaux, fonctions, structures.
+
+Mini-projet : Convertisseur de devises.
+
+Python (polyvalent, facile)
+
+Boucles, fonctions, structures de données (listes, dictionnaires).
+
+Mini-projet : Jeu du pendu.
+
+HTML & CSS
+
+Structure d’une page web, balises, styles, mise en page.
+
+Mini-projet : Page de profil personnelle.
+
+JavaScript
+
+Variables, fonctions, DOM, événements.
+
+Mini-projet : Calculatrice ou TODO list.
+
+React.js
+
+Composants, props, hooks de base.
+
+Mini-projet : Mini-portfolio interactif.
+
+Objectif
+
+Coder en C et Python pour la logique et la mémoire.
+
+Créer des pages web interactives avec HTML, CSS, JS et React.
+
+Préparer la transition vers Niveau 2 (Backend et Full Stack).
+
+
+
+Niveau 2 – Développement Web avancé
+
+Durée : 3 à 6 mois
+
+Frontend (Interface Utilisateur)
+
+HTML & CSS avancé : Flexbox, Grid, animations, responsive design
+
+JavaScript : ES6+, DOM, événements, fetch API
+
+Frameworks et bibliothèques : React.js (composants, hooks, state management), Tailwind CSS
+
+Backend (Serveur & Logique métier)
+
+Node.js avec Express : routes, middleware, gestion des erreurs
+
+Python : Flask ou Django pour les APIs et le serveur
+
+Gestion des utilisateurs : authentification, sessions, JWT
+
+Bases de données
+
+Relationnelles : MySQL, PostgreSQL
+
+NoSQL : MongoDB
+
+Concepts : schéma, requêtes, relations, indexation
+
+Compétences clés
+
+Création et consommation d’API REST
+
+Gestion complète d’un projet web (Frontend + Backend)
+
+Sécurité basique : validation des entrées, protection contre injections
+
+Déploiement simple : Netlify, Vercel ou VPS
+
+Projets pratiques
+
+Portfolio complet : responsive, avec galerie, CV et contact
+
+Application météo : API externe, affichage dynamique
+
+Blog avec API : création, édition, suppression d’articles
+
+Chat en temps réel : WebSockets ou Firebase, notifications
+
+
+
+Niveau 3 – Full Stack
+
+Durée : 6 à 12 mois
+
+Compétences Frontend avancé
+
+React.js avancé : hooks personnalisés, context API, gestion des états complexes
+
+UI/UX : design interactif, responsive avancé, animations
+
+Intégration avec Tailwind CSS ou framework CSS au choix
+
+Compétences Backend avancé
+
+Node.js + Express : architecture MVC, routes complexes, middleware, sécurité
+
+Python : Django/Flask avancé, APIs REST robustes
+
+Gestion des utilisateurs : authentification JWT/OAuth2, autorisations et rôles
+
+Bases de données & API
+
+SQL : MySQL/PostgreSQL, optimisation des requêtes, relations complexes
+
+NoSQL : MongoDB, modélisation de données pour les applications modernes
+
+Création et consommation d’API REST sécurisées
+
+Déploiement & DevOps
+
+Docker : conteneurisation des applications
+
+CI/CD : intégration et déploiement continu avec GitHub Actions ou autre
+
+Déploiement sur VPS ou services cloud (Netlify, Vercel, Heroku)
+
+Projets pratiques
+
+Réseau social simplifié : création d’un compte, publication, commentaires
+
+Application de gestion : CRUD complet avec interface web
+
+Application mobile basique avec React Native : affichage et interaction avec API
+
+Projet Full Stack complet : Frontend + Backend + Base de données + Déploiement
+
+
+
+
+Niveau 4 – Intelligence Artificielle (IA)
+
+Durée : 4 à 6 mois
+
+Langages & outils
+
+Python : langage principal pour le Machine Learning et Deep Learning
+
+Bibliothèques :
+
+NumPy, Pandas → manipulation et analyse de données
+
+Scikit-learn → Machine Learning classique (régression, classification)
+
+TensorFlow, PyTorch → Deep Learning (CNN, RNN)
+
+Compétences clés
+
+Prétraitement et analyse de données (cleaning, normalisation)
+
+Modélisation et évaluation de modèles ML
+
+Conception de réseaux neuronaux (CNN pour images, RNN pour séquences)
+
+Traitement du langage naturel (NLP) : chatbot, analyse de texte
+
+Visualisation des résultats et interprétation des modèles
+
+Projets pratiques
+
+Prédicteur de prix : prédiction de prix immobiliers ou produits via ML
+
+Détecteur de spam : classifier emails ou messages via NLP
+
+Chatbot IA : interaction simple avec utilisateur via NLP
+
+Projet libre IA : analyser dataset public et créer un modèle prédictif
+
+Objectif
+
+Acquérir une base solide en IA et Machine Learning
+
+Être capable de créer des projets IA concrets
+
+Préparer la transition vers Niveau 5 – Cybersécurité ou projets Full Stack + IA
+
+
+
+
+Niveau 5 – Cybersécurité
+
+Durée : continu / en parallèle des autres niveaux
+
+Compétences clés
+
+Réseaux : TCP/IP, modèles OSI, configuration réseau, sniffing et monitoring
+
+Vulnérabilités web : XSS, SQL Injection, CSRF, sécurisation des formulaires
+
+Cryptographie : chiffrement symétrique et asymétrique, hash, certificats SSL
+
+Pentesting : tests d’intrusion, audits de sécurité, exploitation de failles
+
+Outils
+
+Kali Linux : environnement pour pentesting
+
+Metasploit : exploitation et tests de vulnérabilité
+
+Burp Suite : analyse et test des applications web
+
+Python & Bash : automatisation des scripts de sécurité
+
+Projets pratiques
+
+Scanner de vulnérabilités : détection automatisée des failles simples
+
+Scripts d’audit de sécurité : vérification de configurations réseau ou serveurs
+
+Challenges CTF (Capture The Flag) : exercices pratiques pour hacker éthique
+
+Mini-projets web sécurisés : appliquer les bonnes pratiques de sécurité
+
+Certifications recommandées
+
+TryHackMe (débutant → intermédiaire)
+
+CEH (Certified Ethical Hacker)
+
+OSCP (Offensive Security Certified Professional)
+
+Objectif
+
+Acquérir des compétences pratiques en sécurité informatique
+
+Être capable d’identifier et corriger les failles dans des projets réels
+
+Compléter ton profil Full Stack + IA avec un niveau de cybersécurité professionnel
+
+
+
+
+Niveau 6 – Spécialisation & Projets personnels
+
+Durée : illimitée / après consolidation des niveaux précédents
+
+Objectifs principaux
+
+Développer des projets personnels ambitieux
+
+Contribuer à l’open source
+
+Participer à des hackathons ou challenges professionnels
+
+Se préparer à freelance ou emploi dans le développement Full Stack / IA / Cyber
+
+Compétences & technologies avancées
+
+Langages : Rust, Go
+
+GraphQL pour API modernes
+
+Kubernetes pour déploiement et orchestration
+
+CI/CD avancé : GitHub Actions, pipelines automatisés
+
+IA générative : OpenAI, HuggingFace
+
+Projets pratiques
+
+SaaS complet : créer et déployer un service en ligne complet
+
+Contribution open source : participation à des projets existants
+
+Projets IA avancés : chatbot complexe, analyse de données massive, modèles génératifs
+
+Freelance / portfolio : projets réels pour clients ou portfolio professionnel
+
+Objectif final
+
+Être capable de gérer des projets complexes de bout en bout
+
+Combiner Full Stack + IA + Cybersécurité pour un profil hautement qualifié
+
+Se positionner pour emploi, freelance ou entrepreneuriat tech
+
+
+
+✅ Résumé global : Plan complet Informatique
+
+Niveau 1 : Bases C, Python + Web fondamental (HTML, CSS, JS, React)
+
+Niveau 2 : Développement Web avancé (Frontend + Backend + Bases de données + Projets pratiques)
+
+Niveau 3 : Full Stack (Backend avancé, Frontend avancé, DevOps, déploiement, projets complets)
+
+Niveau 4 : Intelligence Artificielle (ML, Deep Learning, NLP, projets IA)
+
+Niveau 5 : Cybersécurité (réseaux, vulnérabilités, pentesting, outils, certifications)
+
+Niveau 6 : Spécialisation & projets personnels (SaaS, Open Source, IA générative, freelance)
